@@ -5,12 +5,12 @@
 use namespace HTL\SGMLStream;
 use type HTL\Pragma\Pragmas;
 
-<<file: Pragmas(vec['PhaLinters', 'digest:382c83c17ca53c891992'])>>
+<<file: Pragmas(vec['PhaLinters', 'digest:118c9065e1dbd6ffb153'])>>
 
 /**
  * @see https://html.spec.whatwg.org/multipage/#the-object-element
  */
-final xhp class object extends HTMLElementBase {
+final class :object extends HTMLElementBase {
 
   use SGMLStream\ElementWithOpenAndCloseTags;
 
